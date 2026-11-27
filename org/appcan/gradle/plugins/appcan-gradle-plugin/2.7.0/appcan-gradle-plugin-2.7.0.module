@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.appcan.gradle.plugins",
+    "module": "appcan-gradle-plugin",
+    "version": "2.7.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "appcan-gradle-plugin-2.7.0.jar",
+          "url": "appcan-gradle-plugin-2.7.0.jar",
+          "size": 141950,
+          "sha512": "326f1390b04a0dbb1ab9a98cfb8b9fc20acbf31c726696096baf77a97ae7d90643831c6b77d468437e3ec889deba7667d19f65a1cc5b55f89411aa24ca54c3cf",
+          "sha256": "df4fa8a04ad5270a92479b9e3dc021ed4df06ae8d897efb4bd49aebb5e2a7cde",
+          "sha1": "c920e791b706fc51926b8544dfcd6b0cf0cbc68d",
+          "md5": "42401857c370aca0846c53c8359a35b4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools.build",
+          "module": "gradle",
+          "version": {
+            "requires": "9.4.1"
+          }
+        },
+        {
+          "group": "com.android.tools",
+          "module": "sdk-common",
+          "version": {
+            "requires": "32.4.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "appcan-gradle-plugin-2.7.0.jar",
+          "url": "appcan-gradle-plugin-2.7.0.jar",
+          "size": 141950,
+          "sha512": "326f1390b04a0dbb1ab9a98cfb8b9fc20acbf31c726696096baf77a97ae7d90643831c6b77d468437e3ec889deba7667d19f65a1cc5b55f89411aa24ca54c3cf",
+          "sha256": "df4fa8a04ad5270a92479b9e3dc021ed4df06ae8d897efb4bd49aebb5e2a7cde",
+          "sha1": "c920e791b706fc51926b8544dfcd6b0cf0cbc68d",
+          "md5": "42401857c370aca0846c53c8359a35b4"
+        }
+      ]
+    }
+  ]
+}
